@@ -1,0 +1,85 @@
+.container {
+  padding: 24rpx;
+}
+
+.page-title-wrap {
+  margin-bottom: 20rpx;
+}
+
+.page-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.page-desc {
+  display: block;
+  margin-top: 8rpx;
+  color: #666;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  box-shadow: 0 8rpx 18rpx rgba(0, 0, 0, 0.05);
+}
+
+.login-box {
+  padding: 16rpx;
+  border-radius: 12rpx;
+  background: #f1f7ff;
+}
+
+.login-text {
+  display: block;
+  color: #3569a6;
+}
+
+.label {
+  display: block;
+  margin: 16rpx 0 10rpx;
+  font-weight: 600;
+}
+
+.input {
+  border: 2rpx solid #dce1eb;
+  border-radius: 10rpx;
+  padding: 14rpx;
+  background: #fafcff;
+}
+
+.textarea {
+  width: 100%;
+  height: 220rpx;
+  border: 2rpx solid #dce1eb;
+  border-radius: 10rpx;
+  padding: 14rpx;
+  box-sizing: border-box;
+  background: #fafcff;
+}
+
+.preview {
+  width: 100%;
+  height: 320rpx;
+  border-radius: 12rpx;
+  margin: 18rpx 0;
+  background: #eceff4;
+}
+
+.hint {
+  display: block;
+  margin-top: 10rpx;
+  color: #8a8f99;
+  font-size: 24rpx;
+}
+
+.secondary-btn {
+  margin-top: 16rpx;
+  border-radius: 12rpx;
+}
+
+.submit-btn {
+  margin-top: 12rpx;
+  border-radius: 12rpx;
+}

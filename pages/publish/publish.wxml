@@ -1,0 +1,25 @@
+<view class="container">
+  <view class="page-title-wrap">
+    <text class="page-title">发布你的风景</text>
+    <text class="page-desc">填写信息并上传图片，发布后会显示在首页。</text>
+  </view>
+
+  <view class="card">
+    <view class="login-box">
+      <text class="login-text" wx:if="{{currentUser}}">当前登录：{{currentUser.username}}（{{currentUser.role}}）</text>
+      <text class="login-text" wx:else>未登录，请先到“我的”页面模拟登录。</text>
+    </view>
+
+    <text class="label">标题</text>
+    <input class="input" placeholder="例如：雨后的西湖" value="{{title}}" bindinput="onInputTitle" />
+
+    <text class="label">风景介绍</text>
+    <textarea class="textarea" placeholder="写下你看到的风景..." value="{{description}}" bindinput="onInputDescription"></textarea>
+
+    <button class="secondary-btn" bindtap="chooseImage">选择图片</button>
+    <text wx:if="{{!imageLocalPath}}" class="hint">建议上传横图，展示效果更好。</text>
+    <image wx:if="{{imageLocalPath}}" class="preview" src="{{imageLocalPath}}" mode="aspectFill"></image>
+
+    <button class="submit-btn" type="primary" loading="{{submitting}}" bindtap="submitPost">发布</button>
+  </view>
+</view>

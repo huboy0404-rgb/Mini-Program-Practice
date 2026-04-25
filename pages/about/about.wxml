@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="top">
+    <text class="top-title">项目说明</text>
+    <text class="top-desc">这是一个新手可练习的前后端小程序项目。</text>
+  </view>
+
+  <view class="card">
+    <text class="title">技术栈</text>
+    <text class="item">小程序端：发布风景图和介绍，查看分享列表</text>
+    <text class="item">账号体系：模拟登录（user/admin）用于学习权限开发</text>
+    <text class="item">后端：Spring Boot 提供 REST 接口</text>
+    <text class="item">数据库：MySQL 5.7 存储风景分享记录</text>
+  </view>
+
+  <button class="back-btn" type="primary" bindtap="goBack">返回首页</button>
+</view>

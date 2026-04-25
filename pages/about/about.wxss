@@ -1,0 +1,45 @@
+.container {
+  padding: 24rpx;
+}
+
+.top {
+  margin-bottom: 20rpx;
+}
+
+.top-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.top-desc {
+  display: block;
+  margin-top: 8rpx;
+  color: #666;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 8rpx 18rpx rgba(0, 0, 0, 0.05);
+}
+
+.title {
+  font-size: 34rpx;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.item {
+  display: block;
+  margin-bottom: 14rpx;
+  color: #555;
+  line-height: 1.5;
+}
+
+.back-btn {
+  border-radius: 12rpx;
+}

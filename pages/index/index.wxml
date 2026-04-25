@@ -1,0 +1,40 @@
+<view class="container">
+  <view class="hero">
+    <text class="hero-title">风景图片分享</text>
+    <text class="hero-desc">记录每一次看见的美景，和大家一起分享。</text>
+    <view class="hero-stats">
+      <text class="hero-stats-text">当前分享 {{posts.length}} 条</text>
+      <text class="hero-stats-tip">支持下拉刷新</text>
+    </view>
+  </view>
+
+  <button class="primary-btn" type="primary" bindtap="goToPublish">+ 去发布风景</button>
+
+  <view class="card list-card">
+    <view class="section-head">
+      <text class="section-title">最新分享</text>
+      <text class="section-sub">按发布时间倒序</text>
+    </view>
+    <text wx:if="{{loading}}" class="empty-tip">加载中...</text>
+    <block wx:if="{{!loading && posts.length > 0}}">
+      <view class="post-item" wx:for="{{posts}}" wx:key="id">
+        <image class="post-image" src="{{item.imageUrl}}" mode="aspectFill"></image>
+        <text class="post-title">{{item.title}}</text>
+        <text class="post-desc">{{item.description}}</text>
+        <text class="post-meta">by {{item.authorName}} · {{item.createdAt}}</text>
+        <button
+          wx:if="{{isAdmin}}"
+          class="delete-btn"
+          size="mini"
+          data-id="{{item.id}}"
+          bindtap="deletePost"
+        >
+          删除
+        </button>
+      </view>
+    </block>
+    <text wx:if="{{!loading && posts.length === 0}}" class="empty-tip">还没有分享内容，快发布第一条吧。</text>
+  </view>
+
+  <button class="ghost-btn" bindtap="goToAbout">查看项目说明</button>
+</view>

@@ -1,0 +1,13 @@
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\config\WebConfig.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\controller\AuthController.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\controller\ScenicPostController.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\controller\UploadController.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\model\AppUser.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\model\CreatePostRequest.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\model\ScenicPost.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\model\SimLoginRequest.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\repository\AppUserRepository.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\repository\ScenicPostRepository.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\ScenicShareApplication.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\service\AuthService.java
+F:\GitHub练习\小程序练习\backend\src\main\java\com\example\scenicshare\service\ScenicPostService.java

@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="card" wx:if="{{currentUser}}">
+    <text class="title">当前已登录</text>
+    <text class="line">用户名：{{currentUser.username}}</text>
+    <text class="line">角色：{{currentUser.role}}</text>
+    <text class="tip" wx:if="{{isAdmin}}">你是管理员，可在首页删除分享内容。</text>
+    <text class="status success">{{loginStatusText}}</text>
+    <button class="secondary-btn" bindtap="logout">退出登录</button>
+  </view>
+
+  <view class="card" wx:else>
+    <text class="title">模拟登录（学习用）</text>
+    <text class="hint">真实上线会改为 wx.login + code2Session，这里先练习账号和权限流程。</text>
+
+    <text class="label">用户名</text>
+    <input class="input" placeholder="例如：xiaobai" value="{{username}}" bindinput="onInputUsername" />
+
+    <text class="label">角色</text>
+    <picker mode="selector" range="{{roleOptions}}" range-key="label" value="{{roleIndex}}" bindchange="onRoleChange">
+      <view class="picker">{{roleOptions[roleIndex].label}}</view>
+    </picker>
+
+    <button type="primary" loading="{{loggingIn}}" bindtap="simLogin">登录</button>
+    <text class="status">{{loginStatusText}}</text>
+  </view>
+
+  <button class="about-btn" bindtap="goToAbout">查看项目说明</button>
+</view>

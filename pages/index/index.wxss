@@ -1,0 +1,139 @@
+.container {
+  padding: 24rpx;
+}
+
+.hero {
+  padding: 28rpx;
+  margin-bottom: 20rpx;
+  border-radius: 20rpx;
+  background: linear-gradient(135deg, #4a90e2 0%, #5ba7ff 100%);
+  color: #fff;
+}
+
+.hero-title {
+  display: block;
+  font-size: 42rpx;
+  font-weight: 700;
+}
+
+.hero-desc {
+  display: block;
+  margin-top: 10rpx;
+  opacity: 0.95;
+}
+
+.hero-stats {
+  margin-top: 18rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-stats-text {
+  font-size: 26rpx;
+}
+
+.hero-stats-tip {
+  font-size: 24rpx;
+  opacity: 0.9;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 8rpx 18rpx rgba(0, 0, 0, 0.05);
+}
+
+.title {
+  font-size: 38rpx;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.desc {
+  color: #666;
+}
+
+.section-title {
+  font-weight: 600;
+  display: block;
+  font-size: 32rpx;
+}
+
+.list-card {
+  margin-top: 18rpx;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.section-sub {
+  color: #999;
+  font-size: 24rpx;
+}
+
+.post-item {
+  margin-top: 20rpx;
+  padding: 0 0 18rpx;
+  border-bottom: 1rpx solid #efefef;
+}
+
+.post-image {
+  width: 100%;
+  height: 320rpx;
+  border-radius: 12rpx;
+  background: #eceff4;
+}
+
+.post-title {
+  margin-top: 10rpx;
+  display: block;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.post-desc {
+  margin-top: 8rpx;
+  display: block;
+  color: #555;
+}
+
+.post-meta {
+  margin-top: 8rpx;
+  display: block;
+  font-size: 24rpx;
+  color: #888;
+}
+
+.delete-btn {
+  margin-top: 12rpx;
+  color: #e65a5a;
+  border: 2rpx solid #f2b1b1;
+  background: #fff6f6;
+}
+
+.empty-tip {
+  margin-top: 14rpx;
+  color: #888;
+  text-align: center;
+  padding: 20rpx 0;
+}
+
+.primary-btn {
+  border-radius: 14rpx;
+}
+
+.ghost-btn {
+  margin-top: 8rpx;
+  border-radius: 14rpx;
+  color: #4a90e2;
+  border: 2rpx solid #4a90e2;
+  background: #fff;
+}
